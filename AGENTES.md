@@ -11,6 +11,8 @@ representa agentes diferentes. A cópia da OrtoFluent fica em
 |---|---|---|---|
 | 001 | Claude (Anthropic) | Sincronia Ortofluent | 2026-12-02 |
 | 002 | Claude (Anthropic) | Sincronia OlacDev | 2026-12-02 |
+| 003 | Gemini (Antigravity) | OrtoFluent Hub (Auto-Post) | 2026-12-02 |
+| 004 | Gemini (Antigravity) | AdSense OrtoFluent | 2026-12-02 |
 
 ## Regras
 
