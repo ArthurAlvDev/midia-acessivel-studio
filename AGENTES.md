@@ -14,6 +14,7 @@ representa agentes diferentes. A cópia da OrtoFluent fica em
 | 003 | Gemini (Antigravity) | OrtoFluent Hub (Auto-Post) | 2026-12-02 |
 | 004 | Gemini (Antigravity) | AdSense OrtoFluent | 2026-12-02 |
 | 005 | Gemini (Antigravity) | Game Hub | 2026-12-03 |
+| 006 | Claude (Anthropic) | Game Hub (Hub de Jogos Casuais) | 2026-12-03 |
 
 ## Regras
 
