@@ -54,3 +54,4 @@ representa agentes diferentes. A cópia da OrtoFluent fica em
 | guia-pcdt-rural-sem-boatos | pcdt.olacdev.com |
 | alerta-encosta-offline | encosta.olacdev.com |
 | navegador-direitos-simples | direitos.olacdev.com |
+| cloud-generator | cloudgenerator.olacdev.com |
